@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax 用量圆环",
+    "description": "在对话框模型选择器右侧用两个同心圆环显示 MiniMax Token Plan 用量：外圈为周额度，内圈为 5 小时额度，均表示已用百分比。悬停查看详情，点击可固定展开面板。仅查询当前选中的 MiniMax provider，复用 设置 → 模型 中已保存的订阅 Key；密钥只留在 Host，不会下发到浏览器。"
+  }
+}

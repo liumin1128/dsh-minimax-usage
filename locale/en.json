@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax usage rings",
+    "description": "Shows MiniMax Token Plan usage as two concentric rings at the right of the composer model selector. The outer ring is the weekly quota and the inner ring the 5-hour quota, both showing the used percentage. Hover for details; click to pin the panel open. Only the currently selected MiniMax provider is queried. The plugin reuses the subscription key already saved in Settings → Models; the key stays on the Host and is never sent to the browser."
+  }
+}
