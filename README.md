@@ -47,6 +47,7 @@
 - `cordis.patch.yml` — 挂载 Host 插件。
 - `locale/*.json` — 插件管理器的中英文标题与说明。
 - `icon.svg` — 保留 MiniMax 品牌渐变的原创同心圆图标。
+- `assets/icon-180.png` — 市场卡片使用的 180×180 位图版本。
 - `LICENSE` — MIT。
 
 ## Credits
